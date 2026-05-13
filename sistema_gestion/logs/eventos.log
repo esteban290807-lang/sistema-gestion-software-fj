@@ -1,0 +1,22 @@
+2026-05-12 17:58:29 - SistemaGestion - INFO - =========================================
+2026-05-12 17:58:29 - SistemaGestion - INFO - INICIANDO SISTEMA DE GESTIÓN SOFTWARE FJ
+2026-05-12 17:58:29 - SistemaGestion - INFO - =========================================
+2026-05-12 18:06:44 - SistemaGestion - INFO - Cliente creado exitosamente: Esteban Torres (ID: 1057581749)
+2026-05-12 18:07:18 - SistemaGestion - WARNING - Opción inválida seleccionada: 
+2026-05-12 18:08:01 - SistemaGestion - ERROR - Fallo al crear reserva: Cliente '1' no encontrado
+2026-05-12 18:08:46 - SistemaGestion - INFO - Reserva RES-1 creada para Esteban Torres
+2026-05-12 18:08:46 - SistemaGestion - INFO - Servicio reservado: Equipo #1
+2026-05-12 18:08:46 - SistemaGestion - INFO - Reserva RES-1 confirmada
+2026-05-12 18:08:46 - SistemaGestion - INFO - Reserva RES-1 procesada. Costo: $100050.0
+2026-05-12 18:08:57 - SistemaGestion - INFO - Reserva RES-DEMO creada para Esteban Torres
+2026-05-12 21:09:46 - SistemaGestion - ERROR - Fallo al registrar cliente: Teléfono inválido: '123' - mínimo 7 dígitos
+2026-05-12 21:10:22 - SistemaGestion - INFO - Cliente creado exitosamente: Angelica SOfia Diaz (ID: 1234567)
+2026-05-12 21:10:28 - SistemaGestion - ERROR - Fallo al crear reserva: Cliente '1231' no encontrado
+2026-05-12 21:10:38 - SistemaGestion - ERROR - Fallo al crear reserva: Cliente '2' no encontrado
+2026-05-12 21:11:07 - SistemaGestion - WARNING - Opción inválida seleccionada: 
+2026-05-12 21:12:03 - SistemaGestion - INFO - Reserva RES-2 creada para Angelica SOfia Diaz
+2026-05-12 21:12:03 - SistemaGestion - INFO - Servicio reservado: Sala de Cine
+2026-05-12 21:12:03 - SistemaGestion - INFO - Reserva RES-2 confirmada
+2026-05-12 21:12:03 - SistemaGestion - INFO - Reserva RES-2 procesada. Costo: $150000.0
+2026-05-12 21:12:20 - SistemaGestion - ERROR - Error al cancelar reserva: Reserva '67' no encontrada
+2026-05-12 21:12:29 - SistemaGestion - INFO - Reserva RES-2 cancelada
